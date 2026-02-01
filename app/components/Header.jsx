@@ -56,8 +56,7 @@ const Header = ({ isDarkMode }) => {
         transition={{ duration: 0.8, delay: 0.5 }}
         className="text-3xl sm:text-6xl lg:text-[66px] font-ovo-serif"
       >
-        Software Developer specializing in building scalable and user-friendly
-        applications, based in India.
+        fullstack web developer based in India.
       </motion.h1>
       <motion.p
         initial={{ opacity: 0 }}
