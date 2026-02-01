@@ -56,7 +56,8 @@ const Header = ({ isDarkMode }) => {
         transition={{ duration: 0.8, delay: 0.5 }}
         className="text-3xl sm:text-6xl lg:text-[66px] font-ovo-serif"
       >
-        fullstack web developer based in India.
+        Software Developer specializing in building scalable and user-friendly
+        applications, based in India.
       </motion.h1>
       <motion.p
         initial={{ opacity: 0 }}
@@ -64,8 +65,9 @@ const Header = ({ isDarkMode }) => {
         transition={{ duration: 0.6, delay: 0.7 }}
         className="max-w-2xl mx-auto font-ovo-serif"
       >
-        I am a fullstack web developer from Jaipur, India with 1 years of
-        experience in multiple companies like Kaleidonex LLP.{" "}
+        I am a Software Engineer based in Jaipur, India, with 1 year of
+        professional experience contributing to full-stack software development
+        projects at companies such as Kaleidonex LLP.{" "}
       </motion.p>
       <div className="flex flex-col sm:flex-row items-center gap-4 mt-4">
         <motion.a
