@@ -1,0 +1,121 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap");
+@import "tailwindcss";
+
+/* ===========================
+   Fonts
+=========================== */
+
+.font-ovo-serif {
+  font-family: "Ovo", serif;
+}
+
+* {
+  font-family: Outfit;
+}
+
+/* ===========================
+   Base Theme
+=========================== */
+
+html {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+html.dark {
+  background-color: #11001f;
+  color: #ffffff;
+}
+
+html,
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ===========================
+   Theme Toggle Icon
+=========================== */
+
+.theme-icon {
+  filter: none;
+}
+
+html.dark .theme-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* Hide header background image in dark mode */
+html.dark .header-bg {
+  display: none;
+}
+
+/* ===========================
+   NAVBAR – DARK MODE
+=========================== */
+
+html.dark nav {
+  background-color: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(12px);
+}
+
+html.dark nav > ul {
+  background-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+nav > ul a {
+  color: #111827;
+  transition: color 0.25s ease;
+}
+
+html.dark nav > ul a {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+html.dark nav > ul a:hover {
+  color: #ffffff;
+}
+
+/* ===========================
+   HERO BUTTONS – DARK MODE
+=========================== */
+
+/* Contact button (filled in light mode) */
+html.dark a[href="#contact"] {
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.6);
+  color: #ffffff;
+}
+
+/* Resume button */
+html.dark a[download] {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Hover effects */
+html.dark a[href="#contact"]:hover,
+html.dark a[download]:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+/* ===========================
+   MOBILE MENU
+=========================== */
+
+html.dark nav ul.fixed {
+  background-color: #11001f;
+  color: #ffffff;
+}
+
+html.dark nav ul.fixed a {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+html.dark nav ul.fixed a:hover {
+  color: #ffffff;
+}
